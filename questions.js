@@ -119,7 +119,7 @@ C: [
 
 D: [
 // Q101–120 EXACT (Interior Design)
-{q:"Space planning primarily focuses on?",o:["Decoration","Arrangement of elements for function and flow","Color Seelction","Furniture Cost"],a:"Arrangement of elements for function and flow"},
+{q:"Space planning primarily focuses on?",o:["Decoration","Arrangement of elements for function and flow","Color Selection","Furniture Cost"],a:"Arrangement of elements for function and flow"},
 {q:"Ergonomics in interior design means:",o:["Style","Comfort & human Usability","Decoration","Color Balance"],a:"Comfort & human Usability"},
 {q:"Which layout is best for small spaces?",o:["Cluttered","Dark and heavy","Open and Minimal","Random"],a:"Open and Minimal"},
 {q:"Circulation in interior refers to:",o:["Movement within a space","Lighting","Furniture Style","Texture"],a:"Movement within a space"},
@@ -128,15 +128,15 @@ D: [
 {q:"Task lighting is used for:",o:["Mood","General Lighting","Specific activities like reading/work","Decoration"],a:"Specific activities like reading/work"},
 {q:"Warm lighting creates:",o:["Formal atmosphere","Cozy and inviting space","Cold feeling","Bright glare"],a:"Cozy and inviting space"},
 {q:"Natural lighting is important because it:",o:["Increases cost","Reduces space","Enhances mood and energy efficiency","Creates darkness"],a:"Enhances mood and energy efficiency"},
-{q:"Accent lighting is used for",o:["Lighting entire room","Highlighting specific elements","Reducing light","Replacing natural light"],a:"Highlighting specific elements"}
-{q:"Which material gives a luxurious feel?",o:["Marble","Plastic","Paper","Rubber"],a:"Marble"}
-{q:"Which material is best for moisture-prone areas (like Bathroom)",o:["Wood","Fabric","Ceramic tiles","Paper"],a:"Ceramic tiles"}
-{q:"Texture in interiors helps to",o:["Reduce interest","Add depth and richness","Flatten design","Remove focus"],a:"Add depth and richness"}
-{q:"Matte finish vs Glossy finish- Matte is",o:["Non-reflective and subtle","Reflective","Bright","Shiny"],a:"Non-reflective and subtle"}
-{q:"Multi-fucntional furniture is useful for",o:["Large spaces","Decoration only","Small spaces optimization","Luxury only"],a:"Small spaces optimization"}
-{q:"Which furniture placement improves space flow?",o:["Blocking pathways","Random placement","Clear circulation paths","Overcrowding"],a:"Clear circulation paths"}
-{q:"Modular furniture means",o:["Fixed furniture","Heavy Furniture","Flexible and customizable units","Antique Pieces"],a:"Flexible and customizable units"}
-{q:"Sustainable interior focuses on",o:["Eco-friendly and efficient design","Expensive materials","Decoration","Trends"],a:"Eco-friendly and efficient design"}
+{q:"Accent lighting is used for",o:["Lighting entire room","Highlighting specific elements","Reducing light","Replacing natural light"],a:"Highlighting specific elements"},
+{q:"Which material gives a luxurious feel?",o:["Marble","Plastic","Paper","Rubber"],a:"Marble"},
+{q:"Which material is best for moisture-prone areas (like Bathroom)",o:["Wood","Fabric","Ceramic tiles","Paper"],a:"Ceramic tiles"},
+{q:"Texture in interiors helps to",o:["Reduce interest","Add depth and richness","Flatten design","Remove focus"],a:"Add depth and richness"},
+{q:"Matte finish vs Glossy finish- Matte is",o:["Non-reflective and subtle","Reflective","Bright","Shiny"],a:"Non-reflective and subtle"},
+{q:"Multi-functional furniture is useful for",o:["Large spaces","Decoration only","Small spaces optimization","Luxury only"],a:"Small spaces optimization"},
+{q:"Which furniture placement improves space flow?",o:["Blocking pathways","Random placement","Clear circulation paths","Overcrowding"],a:"Clear circulation paths"},
+{q:"Modular furniture means",o:["Fixed furniture","Heavy Furniture","Flexible and customizable units","Antique Pieces"],a:"Flexible and customizable units"},
+{q:"Sustainable interior focuses on",o:["Eco-friendly and efficient design","Expensive materials","Decoration","Trends"],a:"Eco-friendly and efficient design"},
 {q:"Indoor plants help in",o:["Reducing Space","Increasing clutter","Blocking light","Improving air quality and aesthetics"],a:"Improving air quality and aesthetics"}
 ],
 

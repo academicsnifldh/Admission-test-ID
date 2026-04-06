@@ -1,0 +1,100 @@
+const questions = [
+  { question: "What is 1 + 1?", options: ["1","2","3","4"], answer: "2" },
+  { question: "What is 2 + 2?", options: ["2","3","4","5"], answer: "4" },
+  { question: "What is 3 + 3?", options: ["5","6","7","8"], answer: "6" },
+  { question: "What is 4 + 4?", options: ["6","7","8","9"], answer: "8" },
+  { question: "What is 5 + 5?", options: ["8","9","10","11"], answer: "10" },
+
+  { question: "What is 6 + 6?", options: ["10","11","12","13"], answer: "12" },
+  { question: "What is 7 + 7?", options: ["12","13","14","15"], answer: "14" },
+  { question: "What is 8 + 8?", options: ["14","15","16","17"], answer: "16" },
+  { question: "What is 9 + 9?", options: ["16","17","18","19"], answer: "18" },
+  { question: "What is 10 + 10?", options: ["18","19","20","21"], answer: "20" },
+
+  { question: "What is 5 × 2?", options: ["8","9","10","11"], answer: "10" },
+  { question: "What is 6 × 2?", options: ["10","11","12","13"], answer: "12" },
+  { question: "What is 7 × 2?", options: ["12","13","14","15"], answer: "14" },
+  { question: "What is 8 × 2?", options: ["14","15","16","17"], answer: "16" },
+  { question: "What is 9 × 2?", options: ["16","17","18","19"], answer: "18" },
+
+  { question: "What is 10 × 2?", options: ["18","19","20","21"], answer: "20" },
+  { question: "What is 3 × 3?", options: ["6","7","8","9"], answer: "9" },
+  { question: "What is 4 × 3?", options: ["10","11","12","13"], answer: "12" },
+  { question: "What is 5 × 3?", options: ["12","13","14","15"], answer: "15" },
+  { question: "What is 6 × 3?", options: ["16","17","18","19"], answer: "18" },
+
+  { question: "What is 12 ÷ 2?", options: ["4","5","6","7"], answer: "6" },
+  { question: "What is 15 ÷ 3?", options: ["3","4","5","6"], answer: "5" },
+  { question: "What is 20 ÷ 4?", options: ["4","5","6","7"], answer: "5" },
+  { question: "What is 18 ÷ 3?", options: ["5","6","7","8"], answer: "6" },
+  { question: "What is 16 ÷ 2?", options: ["6","7","8","9"], answer: "8" },
+
+  { question: "What is 25 ÷ 5?", options: ["4","5","6","7"], answer: "5" },
+  { question: "What is 30 ÷ 6?", options: ["4","5","6","7"], answer: "5" },
+  { question: "What is 9 × 9?", options: ["80","81","82","83"], answer: "81" },
+  { question: "What is 11 × 11?", options: ["120","121","122","123"], answer: "121" },
+  { question: "What is 12 × 12?", options: ["142","144","146","148"], answer: "144" },
+
+  { question: "Capital of India?", options: ["Delhi","Mumbai","Chennai","Kolkata"], answer: "Delhi" },
+  { question: "Capital of USA?", options: ["New York","Washington DC","Chicago","Boston"], answer: "Washington DC" },
+  { question: "Capital of France?", options: ["Paris","London","Rome","Berlin"], answer: "Paris" },
+  { question: "Capital of Japan?", options: ["Seoul","Tokyo","Beijing","Bangkok"], answer: "Tokyo" },
+  { question: "Capital of Germany?", options: ["Munich","Berlin","Hamburg","Frankfurt"], answer: "Berlin" },
+
+  { question: "Sun rises from?", options: ["West","North","East","South"], answer: "East" },
+  { question: "Water freezes at?", options: ["0°C","10°C","50°C","100°C"], answer: "0°C" },
+  { question: "Boiling point of water?", options: ["50°C","80°C","100°C","120°C"], answer: "100°C" },
+  { question: "How many days in a week?", options: ["5","6","7","8"], answer: "7" },
+  { question: "How many months in a year?", options: ["10","11","12","13"], answer: "12" },
+
+  { question: "Which is a programming language?", options: ["HTML","Python","CSS","HTTP"], answer: "Python" },
+  { question: "Which is a browser?", options: ["Chrome","Windows","Linux","Android"], answer: "Chrome" },
+  { question: "Which is an OS?", options: ["Google","Linux","HTML","Excel"], answer: "Linux" },
+  { question: "Which is input device?", options: ["Monitor","Keyboard","Printer","Speaker"], answer: "Keyboard" },
+  { question: "Which is output device?", options: ["Mouse","Keyboard","Monitor","Scanner"], answer: "Monitor" },
+
+  { question: "2^3 = ?", options: ["6","7","8","9"], answer: "8" },
+  { question: "3^2 = ?", options: ["6","7","8","9"], answer: "9" },
+  { question: "Square root of 16?", options: ["2","3","4","5"], answer: "4" },
+  { question: "Square root of 25?", options: ["3","4","5","6"], answer: "5" },
+  { question: "Square root of 36?", options: ["5","6","7","8"], answer: "6" },
+
+  { question: "10% of 100?", options: ["5","10","15","20"], answer: "10" },
+  { question: "20% of 100?", options: ["10","20","30","40"], answer: "20" },
+  { question: "50% of 200?", options: ["50","75","100","125"], answer: "100" },
+  { question: "25% of 200?", options: ["25","50","75","100"], answer: "50" },
+  { question: "75% of 100?", options: ["50","60","70","75"], answer: "75" },
+
+  { question: "Which is even?", options: ["3","5","7","8"], answer: "8" },
+  { question: "Which is odd?", options: ["2","4","6","7"], answer: "7" },
+  { question: "Next number: 2,4,6,?", options: ["7","8","9","10"], answer: "8" },
+  { question: "Next number: 3,6,9,?", options: ["10","11","12","13"], answer: "12" },
+  { question: "Next number: 5,10,15,?", options: ["18","20","25","30"], answer: "20" },
+
+  { question: "Which is largest?", options: ["10","20","30","40"], answer: "40" },
+  { question: "Which is smallest?", options: ["10","5","8","6"], answer: "5" },
+  { question: "Opposite of hot?", options: ["Warm","Cold","Cool","Heat"], answer: "Cold" },
+  { question: "Opposite of up?", options: ["Down","Left","Right","Top"], answer: "Down" },
+  { question: "Opposite of big?", options: ["Large","Huge","Small","Wide"], answer: "Small" },
+
+  { question: "How many hours in a day?", options: ["12","18","24","30"], answer: "24" },
+  { question: "How many minutes in 1 hour?", options: ["30","45","60","90"], answer: "60" },
+  { question: "How many seconds in 1 minute?", options: ["30","45","60","90"], answer: "60" },
+  { question: "Leap year has?", options: ["365","366","364","360"], answer: "366" },
+  { question: "January has?", options: ["30","31","28","29"], answer: "31" },
+
+  { question: "Binary of 2?", options: ["10","11","01","00"], answer: "10" },
+  { question: "Binary of 3?", options: ["10","11","01","00"], answer: "11" },
+  { question: "Binary of 1?", options: ["1","0","10","11"], answer: "1" },
+  { question: "Binary of 0?", options: ["1","0","10","11"], answer: "0" },
+
+  { question: "HTML stands for?", options: ["Hyper Text Markup Language","High Text Machine Language","Hyperlinks Text Mark","None"], answer: "Hyper Text Markup Language" },
+  { question: "CPU stands for?", options: ["Central Process Unit","Central Processing Unit","Computer Power Unit","None"], answer: "Central Processing Unit" },
+  { question: "RAM stands for?", options: ["Read Access Memory","Random Access Memory","Run Access Memory","None"], answer: "Random Access Memory" },
+
+  { question: "Which is prime?", options: ["4","6","9","7"], answer: "7" },
+  { question: "Which is divisible by 3?", options: ["10","11","12","14"], answer: "12" },
+  { question: "Which is divisible by 5?", options: ["12","13","15","17"], answer: "15" },
+  { question: "LCM of 2 and 3?", options: ["5","6","7","8"], answer: "6" },
+  { question: "HCF of 6 and 12?", options: ["2","3","6","12"], answer: "6" }
+];

@@ -131,7 +131,7 @@ function submitTest() {
   });
 
   // 🔥 EMAILJS SEND
-  emailjs.send("service_s2qqq5w", "template_ry59j2t", {
+  emailjs.send("service_s2qqq5w", "template_017arsr", {
     name: document.getElementById("name").value,
     email: document.getElementById("email").value,
     phone: document.getElementById("phone").value,
